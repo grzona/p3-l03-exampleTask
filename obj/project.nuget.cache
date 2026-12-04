@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "YvytnpqalJ4=",
+  "success": true,
+  "projectFilePath": "/home/grzona/pw/p3/lab-prep/L03-ExampleTask/NoteReader/NoteReader.csproj",
+  "expectedPackageFiles": [
+    "/home/grzona/.nuget/packages/microsoft.netcore.app.ref/9.0.23/microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "/home/grzona/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.23/microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
+    "/home/grzona/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.23/microsoft.netcore.app.host.linux-x64.9.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}
